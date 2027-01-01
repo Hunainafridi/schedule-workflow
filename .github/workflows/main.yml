@@ -1,6 +1,10 @@
 name: schedule job
 
 on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
   schedule:
     - cron: "0 0 * * *"
 
@@ -9,5 +13,5 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: print message
+      - name: Print message
         run: echo "schedule workflow executed"
