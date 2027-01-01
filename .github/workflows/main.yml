@@ -8,6 +8,6 @@ on:
    run-script:
      runs-on: ubantu-latest
 
-     steps:
+  steps:
     - name: print message
       runs: echo "schedule workflow executed" 
